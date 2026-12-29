@@ -1,0 +1,17 @@
+{
+  "name": "하나짱 수유일지 / はなちゃん授乳記録",
+  "short_name": "하나짱 수유",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
